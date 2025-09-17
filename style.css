@@ -1,0 +1,66 @@
+body{
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+.menu ul{
+    display: inline-block;
+    list-style: none;
+    display: inline-block;
+}
+.menu img{
+    width: auto;
+    height: 40px;
+}
+.menu a{
+    color: rgb(255, 255, 255)
+}
+.conteudo1{
+    background-color: rgb(45, 146, 255);
+    border-radius: 12px;
+    width: 400px;
+    display: inline-block;
+    color: white;
+    margin: 10px;
+}
+.conteudo2{
+    background-color: rgb(45, 146, 255);
+    border-radius: 12px;
+    width: 400px;
+    display: inline-block;
+    color: white;
+    margin: 10px;
+    
+}
+.conteudo3{
+    background-color: rgb(45, 146, 255);
+    border-radius: 12px;
+    width: 400px;
+    display: inline-block;
+    color: white;
+    margin: 10px;
+}
+.conteudo4{
+    background-color: rgb(45, 146, 255);
+    border-radius: 12px;
+    width: 400px;
+    display: inline-block;
+    color: white;
+    margin: 10px;
+}
+.conteudo5{
+    background-color: rgb(255, 145, 0);
+    border-radius: 12px;
+    width: 400px;
+    display: inline-block;
+    color: white;
+    margin: 10px;
+}
+.conteudo6{
+    background-color: rgb(45, 146, 255);
+    border-radius: 12px;
+    width: 400px;
+    display: inline-block;
+    color: white;
+    margin: 10px;
+}
